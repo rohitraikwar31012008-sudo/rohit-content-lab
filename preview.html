@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rohit Content Idea Generator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{
+  font-family: Arial;
+  margin:0;
+  background:#121212;
+  color:white;
+  text-align:center;
+}
+header{
+  background:#ff5722;
+  padding:20px;
+  font-size:24px;
+}
+.container{
+  padding:30px;
+}
+select, button{
+  padding:10px;
+  margin:10px;
+  font-size:16px;
+}
+#ideaBox{
+  margin-top:20px;
+  background:#1e1e1e;
+  padding:20px;
+  border-radius:10px;
+}
+footer{
+  margin-top:40px;
+  background:#000;
+  padding:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>🔥 Rohit Content Idea Generator</header>
+
+<div class="container">
+
+<h2>Select Your Platform</h2>
+
+<select id="platform">
+  <option value="instagram">Instagram Reels</option>
+  <option value="youtube">YouTube Shorts</option>
+  <option value="food">Food Content</option>
+  <option value="motivation">Motivation</option>
+</select>
+
+<br>
+<button onclick="generateIdea()">Generate Idea</button>
+
+<div id="ideaBox"></div>
+
+</div>
+
+<script>
+function generateIdea(){
+  var platform = document.getElementById("platform").value;
+  var idea = "";
+
+  if(platform === "instagram"){
+    idea = "5 emotional reel ideas with trending music + strong hook line 🔥";
+  }
+  else if(platform === "youtube"){
+    idea = "Top 7 quick viral shorts ideas under 30 seconds 🎬";
+  }
+  else if(platform === "food"){
+    idea = "10 minute budget recipe for students 🍲";
+  }
+  else if(platform === "motivation"){
+    idea = "Hard work vs smart work comparison reel idea 💪";
+  }
+
+  document.getElementById("ideaBox").innerHTML = "<h3>" + idea + "</h3>";
+}
+</script>
+
+<footer>
+© 2026 Rohit Content Lab | Made by Rohit
+</footer>
+
+</body>
+</html>
